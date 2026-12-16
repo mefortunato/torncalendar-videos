@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "weekday": "Thu",
+  "file": "2026-12-17_Thu_wright-flyer-underwear-fabric-to-mars.mp4",
+  "duration_s": 31.2,
+  "event": "Orville and Wilbur Wright make the first powered, controlled airplane flights at Kill Devil Hills, North Carolina, on December 17, 1903.",
+  "is_sports": false,
+  "youtube_title": "The first airplane was covered in underwear fabric",
+  "youtube_description": "Dec 17, 1903: 12 seconds, 120 feet, and wings sewn from cotton muslin sold mostly for women's underwear. A scrap of that fabric later flew on Mars. Photos: Library of Congress (John T. Daniels), NASA/JPL-Caltech. #OnThisDay #Shorts #History",
+  "tiktok_caption": "The Wright brothers sewed their wings on the family sewing machine. A piece of that cloth has since been to Mars. #OnThisDay #History #Aviation",
+  "sources": {
+    "flight_facts": ["NASA PIA24434 caption (photojournal.jpl.nasa.gov/catalog/PIA24434)", "Smithsonian NASM, 1903 Wright Flyer object page", "Wikipedia: Wright Flyer"],
+    "fabric": ["NASA PIA24438 caption", "Wikipedia: Wright Flyer (Pride of the West muslin)"],
+    "camera_never_seen": ["NASA PIA24434 caption"],
+    "wright_brothers_field_JZRO": ["NASA PIA24593 / PIA24650 captions (Wright Brothers Field)", "Wikipedia: Ingenuity (helicopter), citing NASA, BBC, CNN (ICAO code JZRO)"]
+  },
+  "images": ["LoC/NASA 9248164 and PIA24434 (1903, public domain)", "NASA/JPL-Caltech PIA24438, PIA24550 (with ASU/MSSS), PIA24593"]
+}
